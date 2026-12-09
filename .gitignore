@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+models/
+# Assessment materials provided by Spotter: not redistributed in the repo.
+data/*.csv
+docs/Freight_Rate_ML_Assessment.pdf
+docs/ORIGINAL_README.md
+# Personal presentation notes
+docs/LOOM_NOTES.md
